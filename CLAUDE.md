@@ -24,3 +24,5 @@ Example: `"Cultura con vos #1: Buenos Aires en invierno"` becomes `"Buenos Aires
 ## Writing descriptions
 
 The `description` field must be written in first person, in Gaia's own voice — not a third-person summary. Match her style as seen in the actual newsletter text: casual, voseo (vos/podés/querés), warm, with personal anecdotes and occasional rhetorical questions to the reader. Base the description on the newsletter's real body text, not just a dry list of facts.
+
+When the newsletter is a list of items (CDs, books, manuals, movies, etc.), do NOT name the specific items in the description — keep it general so readers have to click through to the newsletter to see what's on the list.
